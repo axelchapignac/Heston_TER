@@ -29,10 +29,10 @@ dv_t = \kappa(\theta - v_t) dt + \xi \sqrt{v_t} dW_t^v
 $$
 
 with:
-- \( \kappa \): mean reversion speed  
-- \( \theta \): long-term variance  
-- \( \xi \): volatility of volatility  
-- \( \rho \): correlation between Brownian motions  
+- κ: mean reversion speed  
+- θ: long-term variance  
+- ξ: volatility of volatility  
+- ρ: correlation between Brownian motions 
 
 Under the **risk-neutral measure \( \mathbb{Q} \)**:
 
