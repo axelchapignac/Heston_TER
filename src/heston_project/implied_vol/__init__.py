@@ -1,2 +1,0 @@
-"""Implied volatility tools."""
-

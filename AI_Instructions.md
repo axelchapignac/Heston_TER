@@ -1,6 +1,6 @@
 
 ---
-## AI Instructions for Codex — Heston Project
+## AI Instructions — Heston Project
 
 ## Project Context
 
@@ -12,16 +12,15 @@ The project starts with option market data cleaning and implied volatility extra
 - calibrate the model to market data
 - simulate stochastic variance dynamics
 - analyze the practical limits of the Feller condition
-- investigate risk-neutral dynamics
 - study high-volatility regimes and possible extensions of the standard framework
 
-The expected coding style is rigorous, modular, numerically stable, and research-oriented.
+The expected coding style is rigorous, modular, numerically stable and robust.
 
 ---
 
 ## General Coding Principles
 
-- Use clear, explicit, and professional Python
+- Use clear and explicit Python
 - Prefer readability over cleverness
 - Write modular code with small reusable functions
 - Add docstrings to all non-trivial functions
@@ -37,9 +36,6 @@ The expected coding style is rigorous, modular, numerically stable, and research
 
 - Always prioritize numerical robustness
 - Explicitly handle edge cases:
-  - near-zero maturity
-  - near-zero variance
-  - very small Vega
   - invalid option quotes
   - non-convergence in root-finding
 - When implementing pricing or simulation routines, include:
@@ -59,7 +55,3 @@ When adding code, organize it under a clean research-oriented structure such as:
 src/
   data/
   implied_vol/
-  heston/
-  calibration/
-  simulation/
-  utils/
