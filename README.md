@@ -95,3 +95,4 @@ Data/...
 In practice, financial markets often operate in regimes where the **Feller condition is violated**, yet the Heston model remains widely used and empirically effective.
 
 This project aims to understand **why**, and whether a more general framework can better capture **extreme volatility behavior**.# Heston_TER
+# Heston_TER
