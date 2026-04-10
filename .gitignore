@@ -6,16 +6,5 @@ __pycache__/
 .venv/
 venv/
 
-# Data outputs
-data/interim/*
-data/processed/*
-!data/interim/.gitkeep
-!data/processed/.gitkeep
-
-# Research outputs
-reports/figures/*
-reports/tables/*
-!reports/figures/.gitkeep
-!reports/tables/.gitkeep
-Data/S&P500/spy_options_data_24.json
+Reports/
 Data/
